@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="plssss" src="https://github.com/user-attachments/assets/15c9199e-1212-4cce-91a7-4b534690dde5" />
+<img width="256" height="256" alt="plssss" src="https://github.com/user-attachments/assets/15c9199e-1212-4cce-91a7-4b534690dde5" />
 
 # Memory Game
 A simple memory game with a few options:
