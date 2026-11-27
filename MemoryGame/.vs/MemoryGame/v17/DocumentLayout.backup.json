@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEE1F86-F50E-4AA7-A064-625E84329A4F}|MemoryGame\\MemoryGame.vcxproj|C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\MemoryTile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3AEE1F86-F50E-4AA7-A064-625E84329A4F}|MemoryGame\\MemoryGame.vcxproj|solutionrelative:MemoryGame\\MemoryTile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AEE1F86-F50E-4AA7-A064-625E84329A4F}|MemoryGame\\MemoryGame.vcxproj|C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\Memory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3AEE1F86-F50E-4AA7-A064-625E84329A4F}|MemoryGame\\MemoryGame.vcxproj|solutionrelative:MemoryGame\\Memory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemoryTile.cpp",
+              "DocumentMoniker": "C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\MemoryTile.cpp",
+              "RelativeDocumentMoniker": "MemoryGame\\MemoryTile.cpp",
+              "ToolTip": "C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\MemoryTile.cpp",
+              "RelativeToolTip": "MemoryGame\\MemoryTile.cpp",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwCgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T05:21:30.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Memory.cpp",
+              "DocumentMoniker": "C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\Memory.cpp",
+              "RelativeDocumentMoniker": "MemoryGame\\Memory.cpp",
+              "ToolTip": "C:\\Users\\Miks\\Desktop\\git_setup\\MemoryGame\\MemoryGame\\Memory.cpp",
+              "RelativeToolTip": "MemoryGame\\Memory.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAUwFkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T04:23:06.335Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿  MemoryTile.cpp
+C:\Users\Miks\Desktop\git_setup\MemoryGame\MemoryGame\MemoryTile.cpp(34,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Miks\Desktop\git_setup\MemoryGame\MemoryGame\MemoryTile.cpp(55,11): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\Miks\Desktop\git_setup\MemoryGame\MemoryGame\MemoryTile.cpp(56,11): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  MemoryGame.vcxproj -> C:\Users\Miks\Desktop\git_setup\MemoryGame\x64\Debug\MemoryGame.exe
